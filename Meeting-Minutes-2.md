@@ -34,7 +34,7 @@
 
 <h1>Meeting Minutes</h1>
 
-<p><strong>Date/Location:</strong> DD-MMM-YYYY, LOCATION</p>
+<p><strong>Date/Location:</strong> 22-10-2024, DHAKA</p>
 <p><strong>Attendees:</strong> Arin Paul Niloy (AP), Shahriar Ratul (SR), Dipanwita Mallick (DM)</p>
 <p><strong>Start Time:</strong> 9:31 PM</p>
 <p><strong>End Time:</strong> 10:00 PM</p>
@@ -46,47 +46,45 @@
     <li>CSS will be done with Tailwind CSS (SR)</li>
 </ul>
 
-<h2>Actions Yet to Be Done</h2>
-<table>
-    <tr>
-        <th>Action</th>
-        <th>Status</th>
-        <th>Allocated Team Member(s)</th>
-        <th>Deadline</th>
-    </tr>
-    <tr>
-        <td>Create Trello board</td>
-        <td>Yet to be done</td>
-        <td>[Insert Name]</td>
-        <td>[Insert Date]</td>
-    </tr>
-    <tr>
-        <td>Create GitHub repo</td>
-        <td>Yet to be done</td>
-        <td>[Insert Name]</td>
-        <td>[Insert Date]</td>
-    </tr>
-</table>
+<h2>Actions</h2>
+<ul>
+    <li>Backend server created with Express.js</li>
+    <li>Backend server needs to be connected with frontend</li>
+    <li>Basic Log In page is progressing</li>
+    <li>Next meeting dates fixed</li>
+</ul>
 
-<h2>Actions Completed</h2>
+<h2>Action Items</h2>
 <table>
     <tr>
         <th>Action</th>
-        <th>Status</th>
         <th>Allocated Team Member(s)</th>
         <th>Deadline</th>
     </tr>
     <tr>
-        <td>Backend server created with Express.js</td>
-        <td>Completed</td>
-        <td>JN</td>
-        <td>[Insert Date]</td>
+        <td>Learn Tailwind.css</td>
+        <td>DM</td>
+        <td>30/10/2024</td>
     </tr>
     <tr>
-        <td>Backend server connected with frontend</td>
-        <td>Completed</td>
-        <td>JN, RC</td>
-        <td>[Insert Date]</td>
+        <td>Learn Express.js</td>
+        <td>AP</td>
+        <td>30/10/2024</td>
+    </tr>
+    <tr>
+        <td>Learn Tailwind.css</td>
+        <td>SM</td>
+        <td>30/10/2024</td>
+    </tr>
+    <tr>
+        <td>UI for Login Page</td>
+        <td>SR</td>
+        <td>30/10/2024</td>
+    </tr>
+    <tr>
+        <td>...</td>
+        <td>...</td>
+        <td>...</td>
     </tr>
 </table>
 
