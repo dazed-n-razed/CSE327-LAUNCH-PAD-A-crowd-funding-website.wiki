@@ -29,7 +29,7 @@
     <li>Next meeting dates fixed</li>
 </ul>
 
-<h2>Action Items</h2>
+
 <table>
     <tr>
         <th>Action</th>
