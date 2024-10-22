@@ -4,22 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-        }
-        h1, h2, h3 {
-            margin-top: 20px;
-        }
-        p {
-            line-height: 1.6;
-        }
-        ul {
-            margin-top: 10px;
-            padding-left: 20px;
-        }
-    </style>
+  
 </head>
 <body>
 
