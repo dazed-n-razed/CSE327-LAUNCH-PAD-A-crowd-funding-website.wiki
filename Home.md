@@ -12,7 +12,7 @@
 
 ---
 
-### **CSE327**
+**CSE327**
 
 **North South University**  
 Dhaka, 30, September 2024
