@@ -1,90 +1,55 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coding Standards for LaunchPad</title>
-</head>
-<body>
+# Coding Standards Document
 
-<h1>Coding Standards for LaunchPad</h1>
+## Introduction
+This document outlines the coding standards and best practices for the development of the LaunchPad crowdfunding web application. Adhering to these standards will improve code readability, maintainability, and collaboration among team members.
 
-<h2>Table of Contents</h2>
-<ol>
-    <li><a href="#introduction">Introduction</a></li>
-    <li><a href="#general-principles">General Principles</a></li>
-    <li><a href="#naming-conventions">Naming Conventions</a></li>
-    <li><a href="#code-structure">Code Structure</a></li>
-    <li><a href="#commenting-and-documentation">Commenting and Documentation</a></li>
-    <li><a href="#error-handling">Error Handling</a></li>
-    <li><a href="#testing">Testing</a></li>
-    <li><a href="#version-control">Version Control</a></li>
-</ol>
+## General Guidelines
+- **Consistency**: Maintain consistent naming conventions and code formatting throughout the project.
+- **Comments**: Write clear and concise comments to explain complex code segments. Use comments to describe the purpose of functions and classes.
+- **Documentation**: Ensure that all public APIs and modules are well-documented. Use tools like JSDoc for JavaScript projects.
 
-<h2 id="introduction">Introduction</h2>
-<p>This document outlines the coding standards to be followed in the LaunchPad crowdfunding web application. Adhering to these standards will ensure that the codebase is maintainable, readable, and scalable.</p>
+## Naming Conventions
+- **Variables**: Use `camelCase` for variable names.
+  - Example: `fundingGoal`, `backerCount`
+  
+- **Functions**: Use `camelCase` for function names.
+  - Example: `calculateTotalFunds()`, `sendNotification()`
+  
+- **Classes**: Use `PascalCase` for class names.
+  - Example: `UserAccount`, `ProjectSubmission`
+  
+- **Constants**: Use `UPPER_SNAKE_CASE` for constants.
+  - Example: `MAX_BACKERS`, `DEFAULT_REWARD_TIER`
 
-<h2 id="general-principles">General Principles</h2>
-<ul>
-    <li><strong>Consistency</strong>: Follow the same conventions throughout the project to ensure uniformity.</li>
-    <li><strong>Clarity</strong>: Write code that is easy to understand for others (and for yourself in the future).</li>
-    <li><strong>Simplicity</strong>: Keep code as simple as possible; avoid overcomplicating solutions.</li>
-    <li><strong>Efficiency</strong>: Optimize code for performance without sacrificing readability.</li>
-</ul>
+## File Structure
+- Organize files into directories based on functionality:
+  - `src/` - Main source code
+  - `src/components/` - React components
+  - `src/services/` - API services
+  - `src/utils/` - Utility functions
+  - `tests/` - Test files
 
-<h2 id="naming-conventions">Naming Conventions</h2>
-<ul>
-    <li><strong>Variables</strong>: Use camelCase for variable names (e.g., <span style="color:blue;">userProfile</span>, <span style="color:blue;">fundingGoal</span>).</li>
-    <li><strong>Functions</strong>: Use camelCase and start with a verb (e.g., <span style="color:blue;">calculateTotal</span>, <span style="color:blue;">sendEmail</span>).</li>
-    <li><strong>Classes</strong>: Use PascalCase (e.g., <span style="color:blue;">ProjectManager</span>, <span style="color:blue;">UserAccount</span>).</li>
-    <li><strong>Constants</strong>: Use UPPER_SNAKE_CASE (e.g., <span style="color:blue;">MAX_USERS</span>, <span style="color:blue;">DEFAULT_TIMEOUT</span>).</li>
-</ul>
+## Code Formatting
+- **Indentation**: Use 2 spaces for indentation.
+- **Line Length**: Limit lines to a maximum of 80 characters.
+- **Braces**: Use braces for all control structures (if, else, for, etc.).
+- **Spacing**: 
+  - Add a space after keywords (`if`, `for`, `while`, etc.).
+  - Add a space before and after operators (`=`, `+`, `-`, etc.).
 
-<h2 id="code-structure">Code Structure</h2>
-<ul>
-    <li><strong>File Organization</strong>: Organize files by feature or module. Use meaningful directory names.</li>
-    <li><strong>Line Length</strong>: Limit lines to 80-120 characters. Break long lines for better readability.</li>
-    <li><strong>Indentation</strong>: Use 2 spaces for indentation in JavaScript and other files. Avoid tabs.</li>
-</ul>
+## Version Control
+- **Commit Messages**: Write clear and descriptive commit messages.
+  - Format: `Type: Description`
+    - Types: `feat`, `fix`, `chore`, `docs`, `style`, `refactor`, `test`
+  - Example: `feat: add user authentication`
 
-<h2 id="commenting-and-documentation">Commenting and Documentation</h2>
-<ul>
-    <li><strong>Inline Comments</strong>: Use inline comments sparingly to explain complex logic. Keep them concise.</li>
-    <li><strong>Function Documentation</strong>: Write documentation for functions using JSDoc or similar standards, including:
-        <ul>
-            <li>Purpose of the function</li>
-            <li>Parameters and their types</li>
-            <li>Return type</li>
-        </ul>
-    </li>
-    <li><strong>README.md</strong>: Maintain an updated README file to describe the project, installation instructions, and usage.</li>
-</ul>
+- **Branch Naming**: Use the following format for branch names:
+  - `feature/feature-name`, `bugfix/issue-name`, `hotfix/issue-name`
 
-<h2 id="error-handling">Error Handling</h2>
-<ul>
-    <li>Use try-catch blocks for handling exceptions. Always log errors with meaningful messages.</li>
-    <li>Avoid silent failures; provide feedback to the user when an error occurs.</li>
-</ul>
+## Testing
+- Write unit tests for all public functions and components.
+- Use a testing framework like Jest for JavaScript.
+- Follow the naming convention for test files: `filename.test.js`.
 
-<h2 id="testing">Testing</h2>
-<ul>
-    <li>Write unit tests for all new features. Aim for a minimum of 80% code coverage.</li>
-    <li>Use descriptive names for test cases that explain the purpose of the test.</li>
-    <li>Run tests before merging any pull requests.</li>
-</ul>
-
-<h2 id="version-control">Version Control</h2>
-<ul>
-    <li><strong>Branching Strategy</strong>: Use feature branches for new features and bugfix branches for bug fixes. Merge into the <span style="color:blue;">main</span> or <span style="color:blue;">develop</span> branch only after approval.</li>
-    <li><strong>Commit Messages</strong>: Write clear, descriptive commit messages that explain the changes made. Use the format:
-        <pre><code><span style="color:blue;">[Type]: [Short description]</span>
-<span style="color:blue;">[Optional longer description]</span></code></pre>
-        Types may include: <span style="color:blue;">feat</span>, <span style="color:blue;">fix</span>, <span style="color:blue;">chore</span>, <span style="color:blue;">docs</span>, etc.
-    </li>
-</ul>
-
-<h2>Conclusion</h2>
-<p>By following these coding standards, we can maintain a high-quality codebase that is easier to understand, maintain, and extend. Consistency is key to successful collaboration among team members.</p>
-
-</body>
-</html>
+## Conclusion
+Following these coding standards will ensure that the codebase remains clean, understandable, and maintainable. All team members are encouraged to contribute to the improvement of these standards as necessary.
