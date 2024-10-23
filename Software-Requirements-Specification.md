@@ -1,8 +1,7 @@
 
-<body>
-  <div class="container">
-    <h1>Software Requirements Specification</h1>
-    <h2>for</h2>
+
+ 
+  
     <h1>LaunchPad: A Crowd Funding Web Application</h1>
     
     <h3>Prepared by:</h3>
@@ -16,8 +15,7 @@
     <h4>Course: CSE327</h4>
     <h4>North South University</h4>
     <h4>Dhaka, 30, September 2024</h4>
-  </div>
-</body>
+
 
 
 
