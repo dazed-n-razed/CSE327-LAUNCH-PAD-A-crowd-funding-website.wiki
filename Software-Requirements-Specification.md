@@ -55,4 +55,50 @@
   
   <li><strong>Operational Risks:</strong> Maintaining performance and reliability during periods of high user traffic to ensure a seamless user experience.</li>
 </ul>
+<h1>Chapter 2: Overall Description</h1>
+
+<h2>2.1 User Classes and Characteristics</h2>
+<ul>
+  <li><strong>Creators:</strong> Individuals or organizations looking to raise funds for their projects. They are typically passionate about their ideas and seek financial support. They may have varying levels of technical proficiency but will need an intuitive platform for project creation and management.</li>
+  
+  <li><strong>Backers:</strong> Individuals who support projects by pledging funds. They range from casual supporters to serious investors. They are generally interested in discovering innovative ideas and want to ensure their contributions are secure and meaningful.</li>
+  
+  <li><strong>Administrators:</strong> Platform staff responsible for managing and overseeing the system. They need access to administrative tools for monitoring projects, handling user issues, and ensuring compliance with platform policies.</li>
+</ul>
+
+<h2>2.2 User Needs</h2>
+<ul>
+  <li><strong>Creators:</strong> Need a straightforward process for creating and launching projects, tools for tracking funding progress, and effective communication channels with backers.</li>
+  
+  <li><strong>Backers:</strong> Need an easy way to browse and search for projects, secure payment options, and clear information about project goals, timelines, and risks. They also want updates and the ability to engage with creators.</li>
+  
+  <li><strong>Administrators:</strong> Need robust tools for managing user accounts, reviewing project submissions, handling disputes, and generating reports on platform performance.</li>
+</ul>
+
+<h2>2.3 Operating Environment</h2>
+<p>LaunchPad will operate as a web-based platform accessible via modern web browsers (e.g., Chrome, Firefox, Safari) on both desktop and mobile devices. The platform will be hosted on secure servers to ensure data protection and system reliability. Users will require an internet connection to access the platform.</p>
+
+<h2>2.4 Constraints</h2>
+<ul>
+  <li><strong>Budgetary Constraints:</strong> Development and operational costs must be managed to ensure sustainability.</li>
+  
+  <li><strong>Regulatory Constraints:</strong> Compliance with local and international regulations regarding crowdfunding, financial transactions, and data protection must be adhered to.</li>
+  
+  <li><strong>Technical Constraints:</strong> The platform must be compatible with various devices and operating systems, and performance should be optimized to handle multiple users simultaneously.</li>
+  
+  <li><strong>Time Constraints:</strong> Development milestones must be met to ensure timely launch and market entry.</li>
+</ul>
+
+<h2>2.5 Assumptions</h2>
+<ul>
+  <li>Users will have basic internet access and familiarity with online platforms.</li>
+  
+  <li>Creators will be motivated to provide accurate and honest information about their projects.</li>
+  
+  <li>Backers will seek secure payment methods and value transparency in project management.</li>
+  
+  <li>The platform will attract a sufficient number of users (both creators and backers) to be sustainable and successful.</li>
+  
+  <li>The necessary technology and infrastructure will be available for the development and hosting of the platform.</li>
+</ul>
 
