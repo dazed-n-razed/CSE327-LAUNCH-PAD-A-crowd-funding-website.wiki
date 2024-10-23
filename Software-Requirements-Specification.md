@@ -101,4 +101,101 @@
   
   <li>The necessary technology and infrastructure will be available for the development and hosting of the platform.</li>
 </ul>
+<h1>Chapter 3: Requirements</h1>
 
+<h2>3.1 Functional Requirements</h2>
+
+<h3>3.1.1 User Registration and Authentication</h3>
+<ul>
+  <li>Users (Creators and Backers) should be able to create accounts using email or social media authentication (e.g., Google, Facebook).</li>
+  <li>The system must support password recovery and user verification via email.</li>
+</ul>
+
+<h3>3.1.2 Project Creation</h3>
+<ul>
+  <li>Creators should be able to submit new projects with necessary details such as title, description, funding goal, deadline, and reward tiers.</li>
+  <li>The system must allow the upload of images and videos to enhance project presentations.</li>
+</ul>
+
+<h3>3.1.3 Project Management</h3>
+<ul>
+  <li>Creators should have access to a dashboard to manage their projects, including the ability to edit project details and track funding progress.</li>
+  <li>The platform should allow creators to post updates and communicate with backers.</li>
+</ul>
+
+<h3>3.1.4 Pledge Management</h3>
+<ul>
+  <li>Backers should be able to browse, search, and filter projects based on categories, funding status, and deadlines.</li>
+  <li>Backers must be able to pledge funds to projects and select reward tiers.</li>
+  <li>The system must handle payment processing securely through integrated payment gateways (e.g., Stripe, PayPal).</li>
+</ul>
+
+<h3>3.1.5 User Interaction</h3>
+<ul>
+  <li>Backers should be able to comment on projects and ask questions to creators.</li>
+  <li>The platform must provide notification systems to inform users of updates, comments, and funding milestones.</li>
+</ul>
+
+<h3>3.1.6 Admin Dashboard</h3>
+<ul>
+  <li>Administrators must have a separate dashboard to monitor project submissions, manage user accounts, and address disputes or reports of misconduct.</li>
+  <li>The admin interface should allow for generating reports on platform usage and project performance.</li>
+</ul>
+
+<h3>3.1.7 Analytics and Reporting</h3>
+<ul>
+  <li>The system should provide creators with analytics regarding their projects, such as funding progress, backer demographics, and engagement metrics.</li>
+</ul>
+
+<h2>3.2 Non-Functional Requirements</h2>
+
+<h3>3.2.1 Performance</h3>
+<ul>
+  <li>The platform should load within 3 seconds under normal traffic conditions.</li>
+  <li>The system must support at least 1000 concurrent users without performance degradation.</li>
+</ul>
+
+<h3>3.2.2 Scalability</h3>
+<ul>
+  <li>The architecture must be scalable to accommodate increased user activity and additional features in the future.</li>
+</ul>
+
+<h3>3.2.3 Security</h3>
+<ul>
+  <li>All user data must be encrypted during transmission (using HTTPS) and storage (using appropriate encryption methods).</li>
+  <li>The platform should implement secure authentication methods (e.g., JWT for token-based authentication).</li>
+</ul>
+
+<h3>3.2.4 Usability</h3>
+<ul>
+  <li>The user interface should be intuitive and easy to navigate, with clear instructions for all processes (e.g., project creation, pledging).</li>
+  <li>The platform must be responsive and functional on various devices, including desktops, tablets, and smartphones.</li>
+</ul>
+
+<h3>3.2.5 Maintainability</h3>
+<ul>
+  <li>The codebase should be well-documented to facilitate future updates and maintenance.</li>
+  <li>The system should allow for modular development, making it easier to implement new features without affecting existing functionality.</li>
+</ul>
+
+<h3>3.2.6 Compliance</h3>
+<ul>
+  <li>The platform must comply with local and international regulations regarding data protection (e.g., GDPR) and financial transactions.</li>
+</ul>
+
+<h2>Appendix A: Glossary of Terms</h2>
+<ul>
+  <li><strong>Crowdfunding:</strong> A method of raising money for a project by collecting small contributions from a large number of people, typically via the internet.</li>
+  <li><strong>Backer:</strong> An individual who contributes funds to a project on a crowdfunding platform.</li>
+  <li><strong>Creator:</strong> An individual or organization that submits a project for funding on a crowdfunding platform.</li>
+  <li><strong>Pledge:</strong> A commitment made by a backer to contribute a specified amount of money to a project.</li>
+  <li><strong>All-or-Nothing Funding:</strong> A crowdfunding model where funds are only collected if the project meets its funding goal by the deadline.</li>
+  <li><strong>MERN Stack:</strong> A JavaScript-based technology stack that includes MongoDB, Express.js, React, and Node.js, used for building web applications.</li>
+</ul>
+
+<h2>Appendix B: References</h2>
+<ul>
+  <li><a href="https://www.investopedia.com/terms/c/crowdfunding.asp">Crowdfunding Basics: A Guide for Beginners</a></li>
+  <li><a href="https://www.mongodb.com/resources/languages/mern-stack">MERN Stack: A Complete Guide</a></li>
+  <li><a href="https://www.uxdesigninstitute.com/blog/ux-design-principles/">User Experience Design Principles</a></li>
+</ul>
