@@ -20,10 +20,10 @@ This document outlines the coding standards to be followed in the LaunchPad crow
 - **Efficiency**: Optimize code for performance without sacrificing readability.
 
 ## Naming Conventions
-- **Variables**: Use camelCase for variable names (e.g., <span style="color:blue;">`userProfile`</span>, <span style="color:blue;">`fundingGoal`</span>).
-- **Functions**: Use camelCase and start with a verb (e.g., <span style="color:blue;">`calculateTotal`</span>, <span style="color:blue;">`sendEmail`</span>).
-- **Classes**: Use PascalCase (e.g., <span style="color:blue;">`ProjectManager`</span>, <span style="color:blue;">`UserAccount`</span>).
-- **Constants**: Use UPPER_SNAKE_CASE (e.g., <span style="color:blue;">`MAX_USERS`</span>, <span style="color:blue;">`DEFAULT_TIMEOUT`</span>).
+- **Variables**: Use camelCase for variable names (e.g., <span style="color:blue;">userProfile</span>, <span style="color:blue;">fundingGoal</span>).
+- **Functions**: Use camelCase and start with a verb (e.g., <span style="color:blue;">calculateTotal</span>, <span style="color:blue;">sendEmail</span>).
+- **Classes**: Use PascalCase (e.g., <span style="color:blue;">ProjectManager</span>, <span style="color:blue;">UserAccount</span>).
+- **Constants**: Use UPPER_SNAKE_CASE (e.g., <span style="color:blue;">MAX_USERS</span>, <span style="color:blue;">DEFAULT_TIMEOUT</span>).
 
 ## Code Structure
 - **File Organization**: Organize files by feature or module. Use meaningful directory names.
@@ -48,5 +48,5 @@ This document outlines the coding standards to be followed in the LaunchPad crow
 - Run tests before merging any pull requests.
 
 ## Version Control
-- **Branching Strategy**: Use feature branches for new features and bugfix branches for bug fixes. Merge into the <span style="color:blue;">`main`</span> or <span style="color:blue;">`develop`</span> branch only after approval.
+- **Branching Strategy**: Use feature branches for new features and bugfix branches for bug fixes. Merge into the <span style="color:blue;">main</span> or <span style="color:blue;">develop</span> branch only after approval.
 - **Commit Messages**: Write clear, descriptive commit messages that explain the changes made. Use the format:
