@@ -11,3 +11,48 @@
     <li><strong>Stakeholders (Business Owners, Investors, etc.):</strong> Aimed at providing insights into how the system will fulfill business needs and drive value creation.</li>
     <li><strong>Quality Assurance (QA) Teams:</strong> Charged with defining test cases and ensuring that the final product meets all specified requirements and quality standards.</li>
 </ul>
+<h2>1.3 Intended Use</h2>
+<p>LaunchPad will be utilized by the following user groups:</p>
+<ul>
+  <li><strong>Project Creators:</strong> Users or organizations seeking to raise funds for their projects. Creators will be able to create campaigns, set funding goals, offer rewards to backers, and provide updates on the project’s progress. They will also have access to metrics regarding their campaign’s performance and manage received funds once a project is successfully funded.</li>
+  
+  <li><strong>Backers:</strong> Individuals or organizations interested in supporting projects. Backers will browse campaigns, pledge funds, and select rewards based on their pledge level. They will also be able to track the progress of the projects they have supported and interact with creators through comments and updates.</li>
+  
+  <li><strong>Administrators:</strong> Platform administrators responsible for monitoring the system, reviewing project submissions, managing user accounts, and ensuring compliance with the platform’s policies. They will have access to tools for resolving disputes, handling reports of misconduct, and managing payments.</li>
+</ul>
+
+<h2>1.4 Product Scope</h2>
+<p>LaunchPad is designed as a comprehensive crowdfunding platform that connects creators seeking funding with backers interested in supporting projects. The platform will offer a variety of features, including:</p>
+<ul>
+  <li><strong>Project Creation:</strong> Users can easily create and submit projects, including detailed descriptions, funding goals, timelines, and reward tiers for backers.</li>
+  
+  <li><strong>Pledge Management:</strong> Backers can browse through various projects, pledge funds, and choose rewards based on their contribution levels.</li>
+  
+  <li><strong>All-or-Nothing Funding Model:</strong> Projects will only receive funds if they meet or exceed their funding goals by the campaign’s end date, ensuring a commitment to project feasibility.</li>
+  
+  <li><strong>User Authentication:</strong> Secure registration and login processes for creators and backers, ensuring data protection and privacy.</li>
+  
+  <li><strong>Payment Integration:</strong> The platform will support various payment methods for seamless transactions, including local and international options.</li>
+  
+  <li><strong>Project Updates and Communication:</strong> Creators can keep backers informed through updates, and backers can interact with creators through comments.</li>
+  
+  <li><strong>Analytics and Reporting:</strong> Creators will have access to insights about their projects, including funding progress and backer demographics.</li>
+  
+  <li><strong>Search and Filter Options:</strong> Users can easily find projects of interest through categories, tags, and search functionality.</li>
+  
+  <li><strong>Mobile Responsiveness:</strong> The platform will be optimized for mobile devices to enhance accessibility for all users.</li>
+</ul>
+<h2>1.5 Risk Definition</h2>
+<p>The following key risks have been identified for LaunchPad:</p>
+<ul>
+  <li><strong>Legal Risks:</strong> Compliance with crowdfunding regulations to avoid legal repercussions.</li>
+  
+  <li><strong>Payment Processing Risks:</strong> Ensuring secure and reliable transactions to protect both creators and backers.</li>
+  
+  <li><strong>Security Risks:</strong> Protecting user data and preventing fraud to maintain trust in the platform.</li>
+  
+  <li><strong>Market Risks:</strong> Attracting enough users to sustain the platform’s growth and viability.</li>
+  
+  <li><strong>Operational Risks:</strong> Maintaining performance and reliability during periods of high user traffic to ensure a seamless user experience.</li>
+</ul>
+
