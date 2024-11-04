@@ -9,7 +9,7 @@
   <li>All members have to work on Trello, GitHub, and discuss on Discord.</li>
 </ol>
 
-<h2>Decisions</h2>
+<h2>Normal Discussions</h2>
 <ol>
   <li>Frontend and Backend.</li>
   <li>Functions and Methods.</li>
