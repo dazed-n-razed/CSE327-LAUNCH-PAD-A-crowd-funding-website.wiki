@@ -1,31 +1,31 @@
-<h1>Meeting Agenda 01</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Agenda 02</title>
+</head>
+<body>
+    <h1>Meeting Agenda 02</h1>
+    <p><strong>Date/Location:</strong> 22-10-2024, DHAKA</p>
+    <p><strong>Attendees:</strong> Arin Paul Niloy (AP), Shahriar Ratul (SR), Dipanwita Mallick (DM)</p>
 
-<h2>Date/Location</h2>
-<p>05-10-2024, North South University, Dhaka</p>
+    <h2>Information Update:</h2>
+    <ol>
+        <li>Learn Node.js, MERN, Express.js</li>
+    </ol>
 
-<h2>Information Update</h2>
-<ol>
-  <li>The next 8 weeks we are going to work on a project.</li>
-  <li>All members have to work on Trello, GitHub, and discuss on Discord.</li>
-</ol>
+    <h2>Decisions:</h2>
+    <ol>
+        <li>Final Decision about programming language we will use.</li>
+        <li>Write the documentation tool, coding standard.</li>
+    </ol>
 
-<h2>Decisions</h2>
-<ol>
-  <li>Frontend and Backend.</li>
-  <li>Functions and Methods.</li>
-  <li>About programming languages.</li>
-  <li>All other things like:
-    <ul>
-      <li>Writing meeting minutes</li>
-      <li>Creating meeting agendas</li>
-      <li>Documentation</li>
-      <li>Coding standards</li>
-    </ul>
-  </li>
-</ol>
-
-<h2>Items Needed</h2>
-<ol>
-  <li>Suitable software like Trello, Discord</li>
-  <li>Learning resources like YouTube videos, journals, etc.</li>
-</ol>
+    <h2>Items Needed:</h2>
+    <ol>
+        <li>Install suitable compiler.</li>
+        <li>Learning those programming languages.</li>
+        <li>Documentation generator.</li>
+    </ol>
+</body>
+</html>
