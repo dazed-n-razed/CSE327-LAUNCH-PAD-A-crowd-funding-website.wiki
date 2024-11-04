@@ -18,7 +18,7 @@
     <li>Frontend will be done by SR</li>
     <li>Backend will be done by AP</li>
     <li>Meeting minutes will be uploaded by AP</li>
-    <li>Documentation will be done by SR</li>
+    <li>Documentation will be done by AP</li>
 </ul>
 
 <h2>Actions</h2>
@@ -58,7 +58,7 @@
     </tr>
     <tr>
         <td>Action-5</td>
-        <td>SR</td>
+        <td>AP</td>
         <td>08/10/2024</td>
     </tr>
 </table>
