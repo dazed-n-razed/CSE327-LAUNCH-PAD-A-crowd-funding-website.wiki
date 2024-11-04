@@ -16,10 +16,10 @@
   <li>About programming languages.</li>
   <li>All other things like:
     <ul>
-      <li>Writing meeting minutes</li>
-      <li>Creating meeting agendas</li>
-      <li>Documentation</li>
-      <li>Coding standards</li>
+      <li>Writing meeting minutes (Who Will be written?)</li>
+      <li>Creating meeting agendas (Who Will be written?)</li>
+      <li>Documentation (Who Will be written?)</li>
+      <li>Coding standards (Who Will be written?)</li>
     </ul>
   </li>
 </ol>
