@@ -6,7 +6,6 @@
     <title>Meeting Agenda</title>
 </head>
 <body>
-    <h1>Meeting Agenda</h1>
     <p><strong>Date/Location:</strong> 22-10-2024, DHAKA</p>
     <p><strong>Attendees:</strong> Arin Paul Niloy (AP), Shahriar Ratul (SR), Dipanwita Mallick (DM)</p>
 
