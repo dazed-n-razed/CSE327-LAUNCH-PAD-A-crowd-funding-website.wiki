@@ -108,9 +108,11 @@
 
 
 
-<!-- Inserted User Stories -->
+<!-- User Stories -->
+
 <h1>User Stories</h1>
 
+<!-- Creator's Perspective User Story -->
 <div class="user-story">
     <h2>User Story: Creator’s Perspective</h2>
     <p><strong>As a</strong> creator on LaunchPad, <br>
@@ -118,7 +120,7 @@
     <strong>So that I can</strong> raise funds for my creative or entrepreneurial endeavor.</p>
     
     <h3>Acceptance Criteria:</h3>
-    <ul class="acceptance-criteria">
+    <ul>
         <li>I can register on the platform.</li>
         <li>I can create a project with a title, description, funding goal, and reward tiers.</li>
         <li>I can upload images and videos for my project.</li>
@@ -126,6 +128,7 @@
     </ul>
 </div>
 
+<!-- Backer's Perspective User Story -->
 <div class="user-story">
     <h2>User Story: Backer’s Perspective</h2>
     <p><strong>As a</strong> backer on LaunchPad, <br>
@@ -133,7 +136,7 @@
     <strong>So that I can</strong> support creators and receive benefits for my contributions.</p>
 
     <h3>Acceptance Criteria:</h3>
-    <ul class="acceptance-criteria">
+    <ul>
         <li>I can register and create an account.</li>
         <li>I can browse projects based on categories or funding goals.</li>
         <li>I can securely pledge funds to a project.</li>
