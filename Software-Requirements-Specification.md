@@ -108,41 +108,33 @@
 
 
 
-<!-- User Stories -->
+# User Stories
 
-<h1>User Stories</h1>
+## Creator’s Perspective
 
-<!-- Creator's Perspective User Story -->
-<div class="user-story">
-    <h2>User Story: Creator’s Perspective</h2>
-    <p><strong>As a</strong> creator on LaunchPad, 
-    <strong>I want to</strong> create and manage a crowdfunding project on the platform, 
-    <strong>So that I can</strong> raise funds for my creative or entrepreneurial endeavor.</p>
-    
-    <h3>Acceptance Criteria:</h3>
-    <ul>
-        <li>I can register on the platform.</li>
-        <li>I can create a project with a title, description, funding goal, and reward tiers.</li>
-        <li>I can upload images and videos for my project.</li>
-        <li>I can monitor funding progress and communicate with backers.</li>
-    </ul>
-</div> <!-- Close Creator's Perspective -->
+**As a** creator on LaunchPad,  
+**I want to** create and manage a crowdfunding project on the platform,  
+**So that I can** raise funds for my creative or entrepreneurial endeavor.
 
-<!-- Backer's Perspective User Story -->
-<div class="user-story">
-    <h2>User Story: Backer’s Perspective</h2>
-    <p><strong>As a</strong> backer on LaunchPad, 
-    <strong>I want to</strong> browse projects, pledge funds, and select rewards, 
-    <strong>So that I can</strong> support creators and receive benefits for my contributions.</p>
+### Acceptance Criteria:
+- I can register on the platform.
+- I can create a project with a title, description, funding goal, and reward tiers.
+- I can upload images and videos for my project.
+- I can monitor funding progress and communicate with backers.
 
-    <h3>Acceptance Criteria:</h3>
-    <ul>
-        <li>I can register and create an account.</li>
-        <li>I can browse projects based on categories or funding goals.</li>
-        <li>I can securely pledge funds to a project.</li>
-        <li>I can choose rewards and track the progress of projects I support.</li>
-    </ul>
-</div> <!-- Close Backer's Perspective -->
+---
+
+## Backer’s Perspective
+
+**As a** backer on LaunchPad,  
+**I want to** browse projects, pledge funds, and select rewards,  
+**So that I can** support creators and receive benefits for my contributions.
+
+### Acceptance Criteria:
+- I can register and create an account.
+- I can browse projects based on categories or funding goals.
+- I can securely pledge funds to a project.
+- I can choose rewards and track the progress of projects I support.
 
 
 
