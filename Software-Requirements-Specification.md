@@ -115,8 +115,8 @@
 <!-- Creator's Perspective User Story -->
 <div class="user-story">
     <h2>User Story: Creator’s Perspective</h2>
-    <p><strong>As a</strong> creator on LaunchPad, <br>
-    <strong>I want to</strong> create and manage a crowdfunding project on the platform, <br>
+    <p><strong>As a</strong> creator on LaunchPad, 
+    <strong>I want to</strong> create and manage a crowdfunding project on the platform, 
     <strong>So that I can</strong> raise funds for my creative or entrepreneurial endeavor.</p>
     
     <h3>Acceptance Criteria:</h3>
@@ -126,13 +126,13 @@
         <li>I can upload images and videos for my project.</li>
         <li>I can monitor funding progress and communicate with backers.</li>
     </ul>
-
+</div> <!-- Close Creator's Perspective -->
 
 <!-- Backer's Perspective User Story -->
 <div class="user-story">
     <h2>User Story: Backer’s Perspective</h2>
-    <p><strong>As a</strong> backer on LaunchPad, <br>
-    <strong>I want to</strong> browse projects, pledge funds, and select rewards, <br>
+    <p><strong>As a</strong> backer on LaunchPad, 
+    <strong>I want to</strong> browse projects, pledge funds, and select rewards, 
     <strong>So that I can</strong> support creators and receive benefits for my contributions.</p>
 
     <h3>Acceptance Criteria:</h3>
@@ -142,6 +142,7 @@
         <li>I can securely pledge funds to a project.</li>
         <li>I can choose rewards and track the progress of projects I support.</li>
     </ul>
+</div> <!-- Close Backer's Perspective -->
 
 
 
