@@ -1,8 +1,9 @@
-
 <h1>Chapter 1: Introduction</h1>
 <p>LaunchPad is an innovative crowdfunding platform designed to connect creators with potential backers, providing a user-friendly space to bring ideas to life. In an era where funding for creative projects can be challenging to secure, LaunchPad aims to empower individuals and organizations by facilitating direct access to financial support from interested supporters. Built using the MERN stack—MongoDB, Express.js, React, and Node.js—LaunchPad will offer a robust and scalable platform to manage diverse projects, from artistic endeavors to entrepreneurial ventures. The platform will provide creators with tools to effectively showcase their ideas and engage with backers, while ensuring a transparent and secure environment for funding. By fostering a vibrant community of creators and supporters, LaunchPad seeks to transform the crowdfunding landscape, making it accessible and rewarding for all. This document outlines the requirements and specifications necessary to realize this vision.</p>
+
 <h2>1.1 Purpose</h2>
 <p>LaunchPad aims to facilitate the process of raising funds for creative, entrepreneurial, and social projects by connecting creators with potential backers. It will allow creators to post project ideas and set funding goals, while backers will be able to pledge financial support.</p>
+
 <h2>1.2 Intended Audience</h2>
 <p>This document is intended for the following key audiences:</p>
 <ul>
@@ -11,6 +12,7 @@
     <li><strong>Stakeholders (Business Owners, Investors, etc.):</strong> Aimed at providing insights into how the system will fulfill business needs and drive value creation.</li>
     <li><strong>Quality Assurance (QA) Teams:</strong> Charged with defining test cases and ensuring that the final product meets all specified requirements and quality standards.</li>
 </ul>
+
 <h2>1.3 Intended Use</h2>
 <p>LaunchPad will be utilized by the following user groups:</p>
 <ul>
@@ -42,6 +44,7 @@
   
   <li><strong>Mobile Responsiveness:</strong> The platform will be optimized for mobile devices to enhance accessibility for all users.</li>
 </ul>
+
 <h2>1.5 Risk Definition</h2>
 <p>The following key risks have been identified for LaunchPad:</p>
 <ul>
@@ -55,6 +58,7 @@
   
   <li><strong>Operational Risks:</strong> Maintaining performance and reliability during periods of high user traffic to ensure a seamless user experience.</li>
 </ul>
+
 <h1>Chapter 2: Overall Description</h1>
 
 <h2>2.1 User Classes and Characteristics</h2>
@@ -101,6 +105,43 @@
   
   <li>The necessary technology and infrastructure will be available for the development and hosting of the platform.</li>
 </ul>
+
+
+
+<!-- Inserted User Stories -->
+<h1>User Stories</h1>
+
+<div class="user-story">
+    <h2>User Story: Creator’s Perspective</h2>
+    <p><strong>As a</strong> creator on LaunchPad, <br>
+    <strong>I want to</strong> create and manage a crowdfunding project on the platform, <br>
+    <strong>So that I can</strong> raise funds for my creative or entrepreneurial endeavor.</p>
+    
+    <h3>Acceptance Criteria:</h3>
+    <ul class="acceptance-criteria">
+        <li>I can register on the platform.</li>
+        <li>I can create a project with a title, description, funding goal, and reward tiers.</li>
+        <li>I can upload images and videos for my project.</li>
+        <li>I can monitor funding progress and communicate with backers.</li>
+    </ul>
+</div>
+
+<div class="user-story">
+    <h2>User Story: Backer’s Perspective</h2>
+    <p><strong>As a</strong> backer on LaunchPad, <br>
+    <strong>I want to</strong> browse projects, pledge funds, and select rewards, <br>
+    <strong>So that I can</strong> support creators and receive benefits for my contributions.</p>
+
+    <h3>Acceptance Criteria:</h3>
+    <ul class="acceptance-criteria">
+        <li>I can register and create an account.</li>
+        <li>I can browse projects based on categories or funding goals.</li>
+        <li>I can securely pledge funds to a project.</li>
+        <li>I can choose rewards and track the progress of projects I support.</li>
+    </ul>
+</div>
+
+<!-- Continue with the rest of the requirements as per the original document -->
 <h1>Chapter 3: Requirements</h1>
 
 <h2>3.1 Functional Requirements</h2>
@@ -146,6 +187,19 @@
 <ul>
   <li>The system should provide creators with analytics regarding their projects, such as funding progress, backer demographics, and engagement metrics.</li>
 </ul>
+
+<h3>3.1.8 File Upload</h3>
+<ul>
+  <li>Users must be able to upload files (images, documents, videos), with size limits, and the system must store and return unique file paths for successful uploads.</li>
+  <li>The system should notify users of successful uploads or errors (e.g., invalid file types, size limits exceeded).</li>
+</ul>
+
+<h3>3.1.9 Search Functionality</h3>
+<ul>
+  <li>Users should be able to search for projects by keywords and view matching results, with the option to filter by categories, funding status, or deadline.</li>
+  <li>The search should display relevant project details, be case-insensitive, and notify users if no results are found.</li>
+</ul>
+
 
 <h2>3.2 Non-Functional Requirements</h2>
 
@@ -199,3 +253,5 @@
   <li><a href="https://www.mongodb.com/resources/languages/mern-stack">MERN Stack: A Complete Guide</a></li>
   <li><a href="https://www.uxdesigninstitute.com/blog/ux-design-principles/">User Experience Design Principles</a></li>
 </ul>
+
+
