@@ -126,7 +126,7 @@
         <li>I can upload images and videos for my project.</li>
         <li>I can monitor funding progress and communicate with backers.</li>
     </ul>
-</div>
+
 
 <!-- Backer's Perspective User Story -->
 <div class="user-story">
@@ -142,7 +142,7 @@
         <li>I can securely pledge funds to a project.</li>
         <li>I can choose rewards and track the progress of projects I support.</li>
     </ul>
-</div>
+
 
 
 <!-- Continue with the rest of the requirements as per the original document -->
