@@ -1,1 +1,1 @@
-![]("C:\Users\arinp\Downloads\photo_6226236067367993687_y.jpg")
+.
