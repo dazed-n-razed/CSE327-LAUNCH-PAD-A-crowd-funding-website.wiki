@@ -112,6 +112,11 @@
 
 3.1 Functional Requirements
 
+
+<h1>Chapter 3: Requirements</h1>
+
+<h2>3.1 Functional Requirements</h2>
+
 1. As a user  
 I want to sign up for an account on the Launchpad platform  
 so that, I can access all features and manage my projects.  
@@ -219,64 +224,6 @@ so that, I feel valued for contributing to a project.
 
 
 <!-- Continue with the rest of the requirements as per the original document -->
-<h1>Chapter 3: Requirements</h1>
-
-<h2>3.1 Functional Requirements</h2>
-
-<h3>3.1.1 User Registration and Authentication</h3>
-<ul>
-  <li>Users (Creators and Backers) should be able to create accounts using email or social media authentication (e.g., Google, Facebook).</li>
-  <li>The system must support password recovery and user verification via email.</li>
-</ul>
-
-<h3>3.1.2 Project Creation</h3>
-<ul>
-  <li>Creators should be able to submit new projects with necessary details such as title, description, funding goal, deadline, and reward tiers.</li>
-  <li>The system must allow the upload of images and videos to enhance project presentations.</li>
-</ul>
-
-<h3>3.1.3 Project Management</h3>
-<ul>
-  <li>Creators should have access to a dashboard to manage their projects, including the ability to edit project details and track funding progress.</li>
-  <li>The platform should allow creators to post updates and communicate with backers.</li>
-</ul>
-
-<h3>3.1.4 Pledge Management</h3>
-<ul>
-  <li>Backers should be able to browse, search, and filter projects based on categories, funding status, and deadlines.</li>
-  <li>Backers must be able to pledge funds to projects and select reward tiers.</li>
-  <li>The system must handle payment processing securely through integrated payment gateways (e.g., Stripe, PayPal).</li>
-</ul>
-
-<h3>3.1.5 User Interaction</h3>
-<ul>
-  <li>Backers should be able to comment on projects and ask questions to creators.</li>
-  <li>The platform must provide notification systems to inform users of updates, comments, and funding milestones.</li>
-</ul>
-
-<h3>3.1.6 Admin Dashboard</h3>
-<ul>
-  <li>Administrators must have a separate dashboard to monitor project submissions, manage user accounts, and address disputes or reports of misconduct.</li>
-  <li>The admin interface should allow for generating reports on platform usage and project performance.</li>
-</ul>
-
-<h3>3.1.7 Analytics and Reporting</h3>
-<ul>
-  <li>The system should provide creators with analytics regarding their projects, such as funding progress, backer demographics, and engagement metrics.</li>
-</ul>
-
-<h3>3.1.8 File Upload</h3>
-<ul>
-  <li>Users must be able to upload files (images, documents, videos), with size limits, and the system must store and return unique file paths for successful uploads.</li>
-  <li>The system should notify users of successful uploads or errors (e.g., invalid file types, size limits exceeded).</li>
-</ul>
-
-<h3>3.1.9 Search Functionality</h3>
-<ul>
-  <li>Users should be able to search for projects by keywords and view matching results, with the option to filter by categories, funding status, or deadline.</li>
-  <li>The search should display relevant project details, be case-insensitive, and notify users if no results are found.</li>
-</ul>
-
 
 <h2>3.2 Non-Functional Requirements</h2>
 
