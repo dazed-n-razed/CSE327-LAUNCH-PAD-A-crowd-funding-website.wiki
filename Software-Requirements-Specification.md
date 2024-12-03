@@ -108,8 +108,6 @@
 
 
 
-# User Stories
-
 3.1 Functional Requirements
 
 
