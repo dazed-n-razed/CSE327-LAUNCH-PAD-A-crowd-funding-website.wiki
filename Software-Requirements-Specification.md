@@ -110,32 +110,112 @@
 
 # User Stories
 
-## Creator’s Perspective
+3.1 Functional Requirements
 
-**As a** creator on LaunchPad,  
-**I want to** create and manage a crowdfunding project on the platform,  
-**So that I can** raise funds for my creative or entrepreneurial endeavor.
+1. As a user  
+I want to sign up for an account on the Launchpad platform  
+so that, I can access all features and manage my projects.  
+**Confirmation**  
+• User has to provide a username, email, and password to sign up.  
+• A confirmation email will be sent to verify the user's email address.  
+• User can log in to their account once the email is verified.
 
-### Acceptance Criteria:
-- I can register on the platform.
-- I can create a project with a title, description, funding goal, and reward tiers.
-- I can upload images and videos for my project.
-- I can monitor funding progress and communicate with backers.
+2. As a user  
+I want to create a new project on Launchpad  
+so that, I can start working on a new idea or product.  
+**Confirmation**  
+• User has to enter the project title, description, and goals.  
+• User can upload images, videos, or files to illustrate their project.  
+• User can select a category for the project (e.g., software, hardware, research).  
+• A unique project page will be created for the user to manage and track progress.
 
----
+3. As a user  
+I want to set a funding goal for my project  
+so that, I can collect the necessary funds to reach my objectives.  
+**Confirmation**  
+• User can set a specific financial goal for their project.  
+• User can adjust the funding goal at any time before reaching it.  
+• The funding goal is displayed on the project page for others to see.
 
-## Backer’s Perspective
+4. As a user  
+I want to share my project on social media  
+so that, I can attract more backers and supporters.  
+**Confirmation**  
+• User can click on a "Share" button to post their project on social media platforms like Facebook, Twitter, or LinkedIn.  
+• User can choose a custom message to accompany the shared link.  
+• The shared post will link directly to the project page on Launchpad.
 
-**As a** backer on LaunchPad,  
-**I want to** browse projects, pledge funds, and select rewards,  
-**So that I can** support creators and receive benefits for my contributions.
+5. As a user  
+I want to send messages or updates to my backers  
+so that, I can keep them informed about the progress of my project.  
+**Confirmation**  
+• User can send mass updates or messages to all backers of their project.  
+• User can specify specific backers or supporters to send private messages.  
+• Users will receive notifications when their backers respond to updates.
 
-### Acceptance Criteria:
-- I can register and create an account.
-- I can browse projects based on categories or funding goals.
-- I can securely pledge funds to a project.
-- I can choose rewards and track the progress of projects I support.
+6. As a user  
+I want to track the total amount of funds raised for my project  
+so that, I can monitor its progress and adjust my strategies.  
+**Confirmation**  
+• User can view the amount raised towards the funding goal in real-time.  
+• User can see the number of backers and the funding milestones achieved.
 
+Backers Perspective
+3.1 Functional Requirements
+
+1. As a backer  
+I want to sign up for an account on the Launchpad platform  
+so that, I can support projects and track my donations.  
+**Confirmation**  
+• Backer has to provide a username, email, and password to sign up.  
+• A confirmation email will be sent to verify the backer's email address.  
+• Backer can log in to their account once the email is verified.
+
+2. As a backer  
+I want to browse and discover new projects on Launchpad  
+so that, I can find projects I want to support.  
+**Confirmation**  
+• Backer can filter projects by category, status, or funding goal.  
+• Backer can sort projects by relevance or the newest updates.  
+• Backer can click on any project to view more details, including goals, funding status, and contributors.
+
+3. As a backer  
+I want to donate funds to a project  
+so that, I can help bring a project to life.  
+**Confirmation**  
+• Backer selects a project and clicks on the “Donate” button.  
+• Backer inputs the donation amount and payment details.  
+• The system confirms the donation and updates the project’s funding goal.  
+• A receipt and confirmation email are sent to the backer.
+
+4. As a backer  
+I want to track my donations and project contributions  
+so that, I can see my impact on the projects I support.  
+**Confirmation**  
+• Backer can view a list of all projects they have donated to.  
+• Backer can track the total amount they have donated across all projects.  
+• Backer can receive updates or notifications when a project they contributed to reaches milestones.
+
+5. As a backer  
+I want to leave comments or feedback on a project  
+so that, I can provide encouragement or suggestions to the project creator.  
+**Confirmation**  
+• Backer can leave comments on the project page.  
+• Backer can interact with other backers and the project creator in the comment section.
+
+6. As a backer  
+I want to receive updates and progress reports from the project creator  
+so that, I can stay informed about the project’s developments.  
+**Confirmation**  
+• Backer will receive email notifications for major updates or milestones achieved by the project.  
+• Backer can also view progress updates on the project page itself.
+
+7. As a backer  
+I want to receive a reward or acknowledgment for my support  
+so that, I feel valued for contributing to a project.  
+**Confirmation**  
+• Backer can choose from available rewards or tiers (if offered by the project creator).  
+• Backer will be notified of when they can expect their reward to be delivered.
 
 
 <!-- Continue with the rest of the requirements as per the original document -->
